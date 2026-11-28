@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Siva Kumar Thandra 👋</h1>
 
 <p align="center">
-  Data Analyst (3+ years) • SQL • Python • Power BI • ETL • ML • RAG/LLMs <br><br>
+  Data Analyst (4+ years) • SQL • Python • Power BI • ETL • ML • RAG/LLMs <br><br>
   📍 Dublin, Ireland &nbsp;•&nbsp; 📧 thandra9618@gmail.com 
   📞 +353 899593341 <br><br>
   <a href="https://www.linkedin.com/in/siva-kumar-thandra/">🔗 LinkedIn</a>
