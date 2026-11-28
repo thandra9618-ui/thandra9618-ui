@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Analyst with 3+ years of experience** in financial 
+I'm a **Data Analyst with 4+ years of experience** in financial 
 reporting, business analysis, and process improvement, currently 
 completing an **MSc in Data Analytics at Dublin Business School**.
 
